@@ -173,11 +173,59 @@
     </div>
   </section>
   
-  <section id="privacy"><div class="wrap privacy"><h2>Privacy</h2><p>MonthCal connects to Google Calendar only when you choose to sign in with your Google account. Access is used to provide the calendar functionality of the app, including displaying and editing calendar information on your behalf.</p>
-    <h3>Google Calendar access</h3><p>MonthCal requests access to Google Calendar data necessary for the features you use. MonthCal does not use Google Calendar data for advertising. (In fact, MonthCal does not have ads.)</p>
-    <h3>Data handling</h3><p>Authentication is performed through Google's standard authorisation flow. Your calendar events are only shown within the app itself. No information is stored or sent anywhere.</p>
-    <h3>Contact</h3><p>Questions about MonthCal or its use of Google Calendar data can be sent to <a href="mailto:coxymla@gmail.com">coxymla@gmail.com</a>.</p>
+  <section id="privacy"><div class="wrap privacy"><h2>Privacy Policy</h2>
+    <p><strong>Effective Date:</strong> December 11, 2026</p>
+    <p>MonthCal is a calendar application for macOS and iOS. MonthCal connects to Google Calendar only when you choose to sign in with your Google account using Google's standard OAuth authorisation flow. Access is used solely to provide the calendar functionality of the app on your device.</p>
+
+    <h3>Google user data accessed</h3>
+    <p>When you connect your Google account, MonthCal accesses the following Google user data via the Google Calendar API (<code>https://googleapis.com</code>):</p>
+    <ul>
+      <li><strong>Calendar Metadata:</strong> The list of calendars associated with your Google account, including calendar names, IDs, time zones, and colour settings.</li>
+      <li><strong>Calendar Events:</strong> Details of events within your calendars, including titles, descriptions, start and end times, locations, recurrence rules, attendee lists, and your response (RSVP) status.</li>
+      <li><strong>Basic Account Identifier:</strong> Your Google account email address, used solely to identify which account is connected within the app.</li>
+    </ul>
+
+    <h3>How Google user data is used</h3>
+    <p>MonthCal uses the Google user data listed above strictly to provide and maintain the core user-facing calendar features of the application on your device:</p>
+    <ul>
+      <li><strong>Displaying Your Schedule:</strong> Rendering your calendars and events in MonthCal's interface.</li>
+      <li><strong>Managing Your Schedule:</strong> Creating, editing, and deleting calendar events and calendars on your behalf based on your direct actions in the app.</li>
+      <li><strong>Synchronisation:</strong> Keeping your local view in MonthCal synchronised with your Google Calendar.</li>
+    </ul>
+    <p>MonthCal does not use Google user data for advertising, marketing, user profiling, or analytics. (In fact, MonthCal does not have ads.)</p>
+
+    <h3>Data sharing, transfer, and disclosure</h3>
+    <p>MonthCal does not share, transfer, sell, or disclose your Google user data to any third parties.</p>
+    <ul>
+      <li>MonthCal operates entirely on your device (macOS/iOS) and communicates directly with Google's API servers.</li>
+      <li>We do not operate external backend servers that collect, process, or store your calendar data.</li>
+      <li>We never transfer your Google user data to third-party analytics providers, advertising networks, data brokers, or AI/machine learning training models.</li>
+    </ul>
+
+    <h3>Data protection mechanisms</h3>
+    <p>MonthCal implements standard security measures to protect your sensitive Google user data and credentials:</p>
+    <ul>
+      <li><strong>Encrypted Transit:</strong> All communication between MonthCal on your device and Google's API servers is encrypted in transit using industry-standard HTTPS/TLS protocols.</li>
+      <li><strong>Secure Token Storage:</strong> OAuth access and refresh tokens issued by Google are stored securely on your device using the native Apple Keychain (macOS/iOS), which encrypts credentials at rest using hardware-backed security.</li>
+      <li><strong>Device-Level Protection:</strong> Any temporary local cache of calendar data used for offline viewing or app performance is stored strictly within the app's sandboxed container on your device, protected by macOS/iOS operating system permissions and device encryption (FileVault / iOS Data Protection).</li>
+    </ul>
+
+    <h3>Data retention and deletion</h3>
+    <p>Because MonthCal does not transmit or store your data on external servers, all data retention is under your direct control on your local device:</p>
+    <ul>
+      <li><strong>Retention:</strong> OAuth tokens and cached calendar data are retained locally on your device only for as long as your Google account remains connected in MonthCal to enable app functionality.</li>
+      <li><strong>In-App Deletion:</strong> You can disconnect your Google account or sign out within MonthCal at any time. Doing so immediately deletes your stored OAuth tokens from the Apple Keychain and purges all locally cached Google Calendar data from the app.</li>
+      <li><strong>Revoking Access via Google:</strong> You can also revoke MonthCal's access at any time through your <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page. Once revoked, MonthCal can no longer access your Google Calendar data.</li>
+      <li><strong>Uninstalling the App:</strong> Deleting MonthCal from your macOS or iOS device permanently removes all locally cached calendar data associated with the app.</li>
+    </ul>
+
+    <h3>Google API Services User Data Policy</h3>
+    <p>MonthCal's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h3>Contact</h3>
+    <p>Questions about MonthCal or its use of Google Calendar data can be sent to <a href="mailto:coxymla@gmail.com">coxymla@gmail.com</a>.</p>
   </div></section>
+
 </main>
 <footer><div class="wrap foot"><span>© 2026 MonthCal</span><span><a href="#privacy">Privacy Policy</a></span></div></footer>
 <div class="lightbox" id="lightbox">
