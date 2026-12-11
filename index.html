@@ -178,7 +178,7 @@
     <p>MonthCal is a calendar application for macOS and iOS. MonthCal connects to Google Calendar only when you choose to sign in with your Google account using Google's standard OAuth authorisation flow. Access is used solely to provide the calendar functionality of the app on your device.</p>
 
     <h3>Google user data accessed</h3>
-    <p>When you connect your Google account, MonthCal accesses the following Google user data via the Google Calendar API (<code>https://googleapis.com</code>):</p>
+    <p>When you connect your Google account, MonthCal accesses the following Google user data via the Google Calendar API (<code>https://www.googleapis.com/auth/calendar</code>):</p>
     <ul>
       <li><strong>Calendar Metadata:</strong> The list of calendars associated with your Google account, including calendar names, IDs, time zones, and colour settings.</li>
       <li><strong>Calendar Events:</strong> Details of events within your calendars, including titles, descriptions, start and end times, locations, recurrence rules, attendee lists, and your response (RSVP) status.</li>
@@ -215,12 +215,12 @@
     <ul>
       <li><strong>Retention:</strong> OAuth tokens and cached calendar data are retained locally on your device only for as long as your Google account remains connected in MonthCal to enable app functionality.</li>
       <li><strong>In-App Deletion:</strong> You can disconnect your Google account or sign out within MonthCal at any time. Doing so immediately deletes your stored OAuth tokens from the Apple Keychain and purges all locally cached Google Calendar data from the app.</li>
-      <li><strong>Revoking Access via Google:</strong> You can also revoke MonthCal's access at any time through your <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page. Once revoked, MonthCal can no longer access your Google Calendar data.</li>
+      <li><strong>Revoking Access via Google:</strong> You can revoke access anytime on your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page, which stops MonthCal from reading or editing your calendar data.</li>
       <li><strong>Uninstalling the App:</strong> Deleting MonthCal from your macOS or iOS device permanently removes all locally cached calendar data associated with the app.</li>
     </ul>
 
     <h3>Google API Services User Data Policy</h3>
-    <p>MonthCal's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>MonthCal's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h3>Contact</h3>
     <p>Questions about MonthCal or its use of Google Calendar data can be sent to <a href="mailto:coxymla@gmail.com">coxymla@gmail.com</a>.</p>
